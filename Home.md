@@ -1,1 +1,1 @@
-Welcome to the s65study wiki!
+s65 스터디를 같이 해보아요 호호호
